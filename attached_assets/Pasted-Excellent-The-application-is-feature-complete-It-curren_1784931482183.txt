@@ -1,0 +1,474 @@
+Excellent.
+
+The application is feature-complete.
+
+It currently supports:
+
+• Importing a LinkedIn Archive
+• Building an Opportunity Graph
+• Career Intelligence
+• Relationship Intelligence
+• Chief of Staff Briefing
+• Highest-Leverage Actions
+• Opportunity Brief
+• Personalized 30-Day Action Plan
+
+The product is no longer a dashboard.
+
+It is an AI Chief of Staff.
+
+==================================================
+OBJECTIVE
+==================================================
+
+Transform the application into a true agentic experience.
+
+The AI should know WHEN additional research is required.
+
+It should NEVER research everything.
+
+It should intelligently identify missing information and retrieve only the context needed to improve a recommendation.
+
+The workflow should demonstrate:
+
+Reason
+
+Research
+
+Refine
+
+==================================================
+CRITICAL ARCHITECTURE
+==================================================
+
+Do NOT redesign the application.
+
+Do NOT change existing workflows.
+
+Do NOT replace existing UI.
+
+Do NOT remove any features.
+
+Instead:
+
+Preserve the current experience and replace mocked research with live intelligence from You.com.
+
+The existing architecture should remain intact.
+
+==================================================
+RESEARCH AGENT
+==================================================
+
+Create a dedicated service:
+
+services/research/liveResearchAgent.ts
+
+This should be the ONLY place in the application that communicates with You.com.
+
+No component should call You.com directly.
+
+==================================================
+RESEARCH TRIGGER
+==================================================
+
+Research should NEVER happen automatically after upload.
+
+Instead:
+
+Research begins ONLY when the user explicitly presses:
+
+Research Live
+
+inside an Opportunity Brief.
+
+This keeps the experience intentional and minimizes unnecessary API usage.
+
+==================================================
+RESEARCH PLANNER
+==================================================
+
+Before calling You.com,
+
+the AI should determine:
+
+"What information am I missing?"
+
+Create:
+
+services/research/researchPlanner.ts
+
+Input:
+
+Opportunity
+
+Chief of Staff Brief
+
+Opportunity Graph
+
+Output:
+
+ResearchPlan
+
+The plan should identify:
+
+Companies
+
+People
+
+Products
+
+Technologies
+
+Industries
+
+Markets
+
+Roles
+
+Only entities directly related to the selected opportunity should be researched.
+
+==================================================
+EXAMPLES
+==================================================
+
+Example 1
+
+Highest-Leverage Action:
+
+Reconnect with Jessica.
+
+Research:
+
+Jessica's current company
+
+Current company initiatives
+
+Recent company news
+
+NOT unrelated companies.
+
+----------------------------------
+
+Example 2
+
+Target Stripe PM role.
+
+Research:
+
+Stripe
+
+Payments
+
+Relevant AI initiatives
+
+Recent launches
+
+Hiring trends
+
+Recent public announcements
+
+----------------------------------
+
+Example 3
+
+Build an AI portfolio project.
+
+Research:
+
+Relevant technologies
+
+Developer trends
+
+Current market demand
+
+==================================================
+YOU.COM
+==================================================
+
+Use the You.com Research API.
+
+Gather:
+
+Recent news
+
+Hiring signals
+
+Leadership updates
+
+Funding
+
+Recent launches
+
+Strategic initiatives
+
+Public product announcements
+
+Relevant market trends
+
+Public documentation
+
+High-quality citations
+
+Never retrieve unrelated information.
+
+==================================================
+NORMALIZATION
+==================================================
+
+Create:
+
+researchNormalizer.ts
+
+Normalize all responses into a common format.
+
+ResearchResult
+
+Fields:
+
+title
+
+entity
+
+entityType
+
+summary
+
+keyFindings
+
+citations
+
+retrievedAt
+
+confidence
+
+relevanceScore
+
+==================================================
+SECOND REASONING PASS
+==================================================
+
+After research completes,
+
+call the Chief of Staff again.
+
+Provide:
+
+Opportunity Graph
+
+Original Brief
+
+Research Results
+
+Ask:
+
+"Given this new information, should the Opportunity Brief change?"
+
+The AI should ONLY regenerate:
+
+Executive Summary
+
+Recommended Action
+
+Action Plan
+
+Opportunity Brief
+
+Do NOT regenerate the entire application.
+
+==================================================
+ACTION PLAN IMPROVEMENTS
+==================================================
+
+The updated Action Plan should reference live information.
+
+Examples:
+
+Build a payments-focused portfolio project because Stripe recently expanded Global Payouts.
+
+Study Anthropic's latest developer tooling before interviewing.
+
+Reach out after a recent funding announcement.
+
+Use specific evidence whenever possible.
+
+==================================================
+LIVE INTELLIGENCE PANEL
+==================================================
+
+Add a new section inside the Opportunity Brief.
+
+Title:
+
+Live Intelligence
+
+Display:
+
+Entity
+
+Summary
+
+Key Findings
+
+Why This Matters
+
+Source Citation
+
+Retrieved Timestamp
+
+Confidence
+
+==================================================
+RESEARCH TIMELINE
+==================================================
+
+Replace generic spinners.
+
+Create a staged reasoning experience.
+
+Examples:
+
+Understanding what requires research...
+
+Planning research strategy...
+
+Researching trusted sources...
+
+Reviewing recent developments...
+
+Connecting findings to your career...
+
+Updating your Chief of Staff Briefing...
+
+Use subtle transitions.
+
+Never use generic loading spinners.
+
+==================================================
+ERROR HANDLING
+==================================================
+
+If You.com is unavailable:
+
+Display:
+
+Live research is temporarily unavailable.
+
+Continue using the existing Opportunity Brief.
+
+Never block the user.
+
+Gracefully degrade.
+
+==================================================
+PERFORMANCE
+==================================================
+
+Cache research during the session.
+
+Avoid duplicate API calls.
+
+Research only what has changed.
+
+Lazy-load research.
+
+Do not impact the responsiveness of the application.
+
+==================================================
+ENGINEERING
+==================================================
+
+Create:
+
+services/research/
+
+liveResearchAgent.ts
+
+researchPlanner.ts
+
+researchNormalizer.ts
+
+types/
+
+ResearchPlan.ts
+
+ResearchRequest.ts
+
+ResearchResult.ts
+
+ResearchCitation.ts
+
+components/
+
+LiveIntelligencePanel.tsx
+
+ResearchTimeline.tsx
+
+ResearchCitationCard.tsx
+
+==================================================
+DEVELOPER MODE
+==================================================
+
+Display:
+
+Research Plan
+
+Entities Selected
+
+Raw You.com Response
+
+Normalized Response
+
+Updated AI Prompt
+
+Updated Opportunity Brief
+
+Execution Plan Diff
+
+==================================================
+DESIGN
+==================================================
+
+Maintain the existing design language.
+
+Cursor
+
+Linear
+
+Notion AI
+
+Apple
+
+Minimal.
+
+Elegant.
+
+Professional.
+
+The research experience should feel like an executive analyst preparing additional intelligence—not a chatbot performing a search.
+
+==================================================
+IMPORTANT
+==================================================
+
+This application is NOT an AI chat interface.
+
+It is NOT a search engine.
+
+It is NOT an autonomous job application tool.
+
+It is an AI Chief of Staff.
+
+Every capability should reinforce that identity.
+
+Research should happen only when it meaningfully improves a user's decision.
+
+Reason first.
+
+Research second.
+
+Refine third.
+
+Maintain the current architecture, preserve all existing functionality, and implement these capabilities incrementally. After each major addition, verify that the application still builds successfully and that no existing functionality has regressed before continuing.
+
+Before writing code, explain the proposed architecture, You.com integration flow, and every new file that will be created or modified, then request approval.

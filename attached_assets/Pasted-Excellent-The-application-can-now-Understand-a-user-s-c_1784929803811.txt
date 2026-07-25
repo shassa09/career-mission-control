@@ -1,0 +1,219 @@
+Excellent.
+
+The application can now:
+
+- Understand a user's career
+- Analyze relationships
+- Generate an executive strategy
+- Rank opportunities
+
+Now we are building the first real action.
+
+==================================================
+OBJECTIVE
+==================================================
+
+The user should be able to pursue an opportunity with one click.
+
+The application should transform a recommendation into an execution plan.
+
+This is NOT autonomous.
+
+The AI prepares everything.
+
+The user remains in control.
+
+==================================================
+SELECT OPPORTUNITY
+==================================================
+
+Every Opportunity card should include:
+
+"Pursue Opportunity"
+
+When clicked:
+
+Open a new page called:
+
+Opportunity Brief
+
+==================================================
+OPPORTUNITY BRIEF
+==================================================
+
+Generate a premium briefing.
+
+Sections:
+
+Opportunity Summary
+
+Why This Opportunity Matters
+
+Probability of Success
+
+Potential Risks
+
+Suggested Timeline
+
+Expected Outcome
+
+Preparation Checklist
+
+==================================================
+30-DAY EXECUTION PLAN
+==================================================
+
+Generate a week-by-week roadmap.
+
+Week 1
+
+Research
+
+Learning
+
+Networking
+
+Week 2
+
+Project
+
+Resume updates
+
+Portfolio improvements
+
+Week 3
+
+Outreach
+
+Applications
+
+Relationship building
+
+Week 4
+
+Interview preparation
+
+Follow-up strategy
+
+==================================================
+OUTREACH DRAFT
+==================================================
+
+If the opportunity involves a person:
+
+Generate:
+
+LinkedIn Message
+
+Email Draft
+
+Conversation Starters
+
+Shared Context
+
+Tone should be:
+
+Professional
+
+Warm
+
+Specific
+
+Never generic.
+
+==================================================
+INTERVIEW PREPARATION
+==================================================
+
+If the opportunity targets a company:
+
+Generate:
+
+Likely interview themes
+
+Key products
+
+Recent initiatives
+
+Suggested stories from the user's experience
+
+Behavioral examples
+
+==================================================
+PROJECT RECOMMENDATION
+==================================================
+
+If the opportunity recommends building something:
+
+Generate:
+
+Project title
+
+Problem statement
+
+MVP scope
+
+Tech stack
+
+Portfolio value
+
+Estimated completion time
+
+==================================================
+EXPORT
+==================================================
+
+Allow exporting the Opportunity Brief as:
+
+PDF
+
+Markdown
+
+==================================================
+ENGINEERING
+==================================================
+
+Create:
+
+services/execution/
+
+executionPlanner.ts
+
+types/
+
+ExecutionPlan.ts
+
+components/
+
+ExecutionTimeline.tsx
+
+OpportunityBrief.tsx
+
+PreparationChecklist.tsx
+
+==================================================
+DEVELOPER MODE
+==================================================
+
+Display:
+
+Execution JSON
+
+Roadmap JSON
+
+Generated Outreach
+
+==================================================
+IMPORTANT
+
+Do NOT send emails.
+
+Do NOT message people.
+
+Do NOT apply to jobs.
+
+Prepare everything.
+
+The user approves every action.
+
+Explain every file before asking for approval.

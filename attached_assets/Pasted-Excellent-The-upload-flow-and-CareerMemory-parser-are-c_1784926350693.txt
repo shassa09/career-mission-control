@@ -1,0 +1,161 @@
+Excellent.
+
+The upload flow and CareerMemory parser are complete.
+
+We are NOT adding new integrations yet.
+
+We are now building the first "wow" moment.
+
+========================
+
+OBJECTIVE
+
+========================
+
+After CareerMemory is created, generate a Career Intelligence Report.
+
+This is NOT AI yet.
+
+This is deterministic analysis.
+
+The goal is to make the application immediately useful before adding LLM reasoning.
+
+========================
+
+Create a new module called Career Intelligence.
+
+Input:
+
+CareerMemory
+
+Output:
+
+CareerInsights
+
+========================
+
+Calculate:
+
+- Total years of experience (best estimate)
+
+- Current company
+
+- Previous companies
+
+- Number of companies worked at
+
+- Number of skills
+
+- Number of LinkedIn connections
+
+- Top 10 companies represented in the user's network
+
+- Top 10 job titles represented in the user's network
+
+- Most common industries represented
+
+- Career timeline
+
+- Career progression summary
+
+========================
+
+Then create a new section called
+
+Career Snapshot
+
+Display:
+
+Career Scorecard
+
+Years of Experience
+
+Connections
+
+Skills
+
+Companies Worked
+
+Largest Network Company
+
+Career Progression
+
+Top Network Companies
+
+Top Roles in Network
+
+========================
+
+Then create another section:
+
+Interesting Findings
+
+Generate deterministic insights like:
+
+"You know 37 people at Microsoft."
+
+"Most of your network works in AI."
+
+"Your strongest network is in FinTech."
+
+"You've worked across 3 industries."
+
+"You have more Product Managers in your network than Engineers."
+
+Do NOT use AI.
+
+Only calculate from the uploaded data.
+
+========================
+
+Engineering
+
+Create:
+
+services/
+
+career/
+
+careerInsights.ts
+
+types/
+
+CareerInsights.ts
+
+Keep everything modular.
+
+No OpenAI.
+
+No You.com.
+
+No One.
+
+No external APIs.
+
+Everything should be deterministic.
+
+========================
+
+UI
+
+Display these insights beautifully.
+
+Think Apple.
+
+Think Linear.
+
+No charts.
+
+Cards only.
+
+Large typography.
+
+This should feel like the application truly understands the user's career.
+
+========================
+
+At the end,
+
+show the generated CareerInsights JSON in developer mode.
+
+Explain every file before asking for approval.

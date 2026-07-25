@@ -1,0 +1,305 @@
+The current LinkedIn import experience only accepts ZIP archives.
+
+This is not the desired user experience.
+
+For example, uploading a valid LinkedIn file like "Connections.csv" immediately fails with:
+
+"Connections.csv is not a ZIP file."
+
+Instead of requiring a ZIP archive, I want the import experience to intelligently accept multiple LinkedIn export formats while preserving full backwards compatibility.
+
+==================================================
+OBJECTIVE
+==================================================
+
+Create a single, unified LinkedIn import experience.
+
+The user should NOT have to choose an import type.
+
+The application should automatically detect what was uploaded and process it appropriately.
+
+The importer should support:
+
+1. LinkedIn ZIP archive (recommended)
+
+2. Extracted LinkedIn export folder
+
+3. Multiple LinkedIn export files selected at the same time
+
+The user should simply drag-and-drop or select their files.
+
+The application should handle everything automatically.
+
+==================================================
+SUPPORTED FILES
+==================================================
+
+Support these MVP datasets:
+
+• Profile
+• Positions
+• Connections.csv
+• Skills.csv
+• Education
+• Certifications
+• Messages (metadata only)
+
+Messages should only extract:
+
+• participant
+• timestamp
+• message count
+
+Do NOT parse message contents.
+
+==================================================
+UPLOAD EXPERIENCE
+==================================================
+
+Replace the current ZIP-only upload with a single upload component.
+
+The upload area should accept:
+
+✓ ZIP archives
+
+✓ Folders (where browser support allows)
+
+✓ Multiple CSV / JSON files
+
+Users should also be able to drag-and-drop.
+
+The upload area should clearly communicate:
+
+"Supports LinkedIn ZIP archives, extracted folders, or multiple LinkedIn export files."
+
+==================================================
+AUTOMATIC IMPORT DETECTION
+==================================================
+
+Detect the uploaded content automatically.
+
+If:
+
+ZIP
+
+→ Use the ZIP parser.
+
+Folder
+
+→ Traverse and parse the folder.
+
+Multiple files
+
+→ Detect each file individually and build the import from the available datasets.
+
+The user should never need to specify what they uploaded.
+
+==================================================
+MULTI-FILE IMPORT
+==================================================
+
+Support selecting multiple files at once.
+
+Example:
+
+Profile.csv
+
+Positions.csv
+
+Connections.csv
+
+Skills.csv
+
+Education.csv
+
+Certifications.csv
+
+Messages.csv
+
+The importer should recognize every file automatically.
+
+No sequential uploads should be required.
+
+==================================================
+IMPORT VALIDATION
+==================================================
+
+Do NOT reject CSV files simply because they are not ZIP archives.
+
+Instead:
+
+Validate:
+
+• filename
+
+• dataset type
+
+• file format
+
+• parseability
+
+Only reject:
+
+• unsupported file types
+
+• malformed files
+
+• corrupted files
+
+==================================================
+IMPORT SUMMARY
+==================================================
+
+After parsing, display a summary.
+
+Example:
+
+Import Complete
+
+✓ Profile
+
+✓ Positions
+
+✓ Connections
+
+✓ Skills
+
+✓ Education
+
+✓ Certifications
+
+⚪ Messages (optional)
+
+Opportunity Graph Ready
+
+If optional datasets are missing, explain which additional insights they enable.
+
+==================================================
+OPPORTUNITY GRAPH
+==================================================
+
+Build the Opportunity Graph from whatever valid datasets are available.
+
+Missing optional files should never block graph creation.
+
+Gracefully reduce functionality where required.
+
+==================================================
+ERROR HANDLING
+==================================================
+
+Replace the current error:
+
+"Connections.csv is not a ZIP file."
+
+with intelligent behavior.
+
+Examples:
+
+"This appears to be a LinkedIn Connections export."
+
+or
+
+"We detected 6 supported LinkedIn datasets."
+
+If a required dataset is missing, explain what is missing instead of failing.
+
+==================================================
+BACKWARDS COMPATIBILITY
+==================================================
+
+The existing ZIP workflow must continue working exactly as it does today.
+
+This is an extension of the importer, not a replacement.
+
+==================================================
+ARCHITECTURE
+==================================================
+
+Separate responsibilities cleanly.
+
+Suggested organization:
+
+Import Detector
+
+ZIP Importer
+
+Folder Importer
+
+Multi-File Importer
+
+Dataset Validator
+
+Opportunity Graph Builder
+
+All import methods should produce the exact same normalized Opportunity Graph.
+
+The rest of the application should not care how the data was imported.
+
+==================================================
+USER EXPERIENCE
+==================================================
+
+The import process should feel intelligent.
+
+Use staged progress messages instead of generic loading.
+
+Examples:
+
+Detecting LinkedIn export...
+
+Reading career history...
+
+Building Opportunity Graph...
+
+Understanding your professional network...
+
+Preparing your Chief of Staff Briefing...
+
+==================================================
+TESTING
+==================================================
+
+Verify the following scenarios:
+
+✓ ZIP archive
+
+✓ Folder upload
+
+✓ Multiple files uploaded simultaneously
+
+✓ Missing optional files
+
+✓ Duplicate files
+
+✓ Invalid files
+
+✓ Mixed ZIP + CSV upload
+
+If both a ZIP archive and individual files are uploaded, prefer the ZIP archive and notify the user that duplicate files were ignored.
+
+==================================================
+IMPORTANT
+==================================================
+
+Do NOT redesign the Opportunity Graph.
+
+Do NOT modify the Chief of Staff workflow.
+
+Do NOT change downstream AI prompts.
+
+Only improve the import experience.
+
+Before writing any code:
+
+1. Explain why the current implementation only accepts ZIP files.
+
+2. Explain how the upload component will be redesigned.
+
+3. List every file that will be created or modified.
+
+4. Describe how automatic import detection will work.
+
+5. Describe how backwards compatibility will be preserved.
+
+Wait for approval before implementing.

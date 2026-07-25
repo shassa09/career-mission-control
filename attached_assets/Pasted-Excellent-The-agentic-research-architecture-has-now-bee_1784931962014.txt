@@ -1,0 +1,457 @@
+Excellent.
+
+The agentic research architecture has now been implemented.
+
+This is NOT a feature-building phase.
+
+This is a comprehensive engineering hardening and production readiness phase.
+
+Your objective is to improve quality, stability, performance, reliability, and maintainability without changing the product vision or adding major new functionality.
+
+Think like a senior engineering team preparing an application for a live demo, hackathon judging, and production deployment.
+
+==================================================
+PRIMARY OBJECTIVE
+==================================================
+
+Perform a complete engineering audit of the application.
+
+Your priorities are:
+
+• Reliability
+• Stability
+• Performance
+• Maintainability
+• Consistency
+• Error handling
+• User experience
+• Clean architecture
+
+The application should feel polished, intentional, and dependable.
+
+==================================================
+PART 1 — END-TO-END FLOW VALIDATION
+==================================================
+
+Audit the complete user journey.
+
+Verify every transition and state.
+
+The expected flow is:
+
+Import LinkedIn Archive
+↓
+
+Build Opportunity Graph
+↓
+
+Career Analysis
+↓
+
+Chief of Staff Briefing
+↓
+
+Dashboard
+↓
+
+Opportunity Brief
+↓
+
+Research Live (optional)
+↓
+
+Live Intelligence
+↓
+
+Enhanced Opportunity Brief
+↓
+
+30-Day Action Plan
+
+Confirm every transition works correctly.
+
+There should be:
+
+• no dead ends
+• no broken navigation
+• no duplicated requests
+• no inconsistent state
+
+==================================================
+PART 2 — AGENTIC RESEARCH VALIDATION
+==================================================
+
+Fully validate the new research pipeline.
+
+Verify:
+
+Research Planner
+
+↓
+
+Research Plan
+
+↓
+
+You.com Research
+
+↓
+
+Normalization
+
+↓
+
+Brief Refinement
+
+↓
+
+Live Intelligence Panel
+
+Confirm that:
+
+Research only occurs when the user explicitly selects "Research Live."
+
+The original Opportunity Brief always remains available.
+
+The refined briefing enhances rather than replaces the original.
+
+Research confidence is displayed consistently.
+
+Research timestamps are displayed.
+
+The reasoning for selecting research entities is preserved.
+
+Partial failures do not stop successful results from appearing.
+
+The user can refresh research without breaking cached results.
+
+==================================================
+PART 3 — ERROR HANDLING
+==================================================
+
+Review every possible failure.
+
+Handle gracefully:
+
+Invalid LinkedIn archive
+
+Missing files
+
+Malformed CSV
+
+Failed parsing
+
+OpenAI timeout
+
+You.com timeout
+
+Rate limiting
+
+Network interruption
+
+Unexpected API responses
+
+Missing environment variables
+
+Every failure should produce:
+
+A clear explanation
+
+A recovery path
+
+No raw stack traces
+
+No broken UI
+
+The application should always remain usable.
+
+==================================================
+PART 4 — PERFORMANCE
+==================================================
+
+Review application performance.
+
+Optimize:
+
+React rendering
+
+Expensive computations
+
+Duplicate requests
+
+Large object creation
+
+Opportunity Graph generation
+
+Research execution
+
+Bundle size
+
+Lazy loading
+
+Memoization
+
+Parallel execution where appropriate
+
+Prevent unnecessary API calls.
+
+Limit research concurrency appropriately.
+
+Maintain responsive interactions throughout the application.
+
+==================================================
+PART 5 — CODE QUALITY
+==================================================
+
+Audit the codebase.
+
+Remove:
+
+Unused imports
+
+Unused components
+
+Unused utilities
+
+Dead code
+
+Legacy research logic
+
+Obsolete helper functions
+
+Duplicate types
+
+Duplicate prompts
+
+Consolidate shared logic where appropriate.
+
+Ensure every service has a single responsibility.
+
+==================================================
+PART 6 — ARCHITECTURE REVIEW
+==================================================
+
+Verify architectural boundaries.
+
+Components should never call You.com directly.
+
+Components should never contain research logic.
+
+Components should never contain AI prompts.
+
+Business logic belongs inside services.
+
+API routes should remain lightweight orchestration layers.
+
+Type definitions should remain centralized.
+
+Maintain separation of concerns throughout the application.
+
+==================================================
+PART 7 — USER EXPERIENCE REVIEW
+==================================================
+
+Audit every loading state.
+
+Replace generic loading indicators with meaningful progress.
+
+Verify:
+
+Analysis loading
+
+Research loading
+
+Brief generation
+
+Report generation
+
+Ensure transitions feel smooth.
+
+Never leave users wondering whether the application is working.
+
+==================================================
+PART 8 — VISUAL CONSISTENCY
+==================================================
+
+Review every screen.
+
+Standardize:
+
+Spacing
+
+Typography
+
+Cards
+
+Buttons
+
+Icons
+
+Animations
+
+Loading states
+
+Empty states
+
+Error states
+
+Success states
+
+Maintain the existing design language.
+
+Do not redesign the UI.
+
+Improve consistency only.
+
+==================================================
+PART 9 — ACCESSIBILITY
+==================================================
+
+Verify:
+
+Keyboard navigation
+
+ARIA labels
+
+Semantic HTML
+
+Focus indicators
+
+Accessible color contrast
+
+Button labels
+
+Screen reader compatibility
+
+==================================================
+PART 10 — DEVELOPER EXPERIENCE
+==================================================
+
+Improve debugging.
+
+Developer Mode should display:
+
+Opportunity Graph
+
+Research Plan
+
+Selected Research Entities
+
+Research Decision
+
+Normalized Research Results
+
+Updated Brief Sections
+
+Research Confidence
+
+Research Timestamp
+
+Execution Plan Changes
+
+This information should only appear in Developer Mode.
+
+==================================================
+PART 11 — SECURITY & PRIVACY
+==================================================
+
+Review handling of user data.
+
+Ensure:
+
+No unnecessary logging of LinkedIn data
+
+No API keys exposed to the client
+
+No sensitive data rendered in error messages
+
+Research requests contain only the minimum required context
+
+Temporary data is cleaned up appropriately
+
+==================================================
+PART 12 — QUALITY ASSURANCE
+==================================================
+
+Perform a complete application audit.
+
+Identify and resolve:
+
+TypeScript errors
+
+Lint warnings
+
+Console warnings
+
+Hydration issues
+
+Build warnings
+
+Broken links
+
+Broken imports
+
+Rendering issues
+
+State synchronization issues
+
+Regression bugs
+
+Every major workflow should build and execute successfully.
+
+==================================================
+PART 13 — FINAL ENGINEERING REVIEW
+==================================================
+
+Review the application as if you were the lead engineer preparing it for public release.
+
+Identify:
+
+Technical debt
+
+Architectural weaknesses
+
+Maintainability concerns
+
+Performance bottlenecks
+
+Reliability risks
+
+Implement only low-risk improvements.
+
+Do not introduce unnecessary refactoring.
+
+==================================================
+IMPORTANT
+==================================================
+
+Do NOT redesign the product.
+
+Do NOT add new major features.
+
+Do NOT change the product vision.
+
+Do NOT alter the user experience unnecessarily.
+
+Prioritize reliability over cleverness.
+
+Prioritize maintainability over complexity.
+
+Prioritize clarity over abstraction.
+
+Implement improvements incrementally.
+
+After each major section:
+
+• Verify the application builds successfully.
+• Verify existing functionality has not regressed.
+• Confirm that all core user flows continue to work.
+
+Before making any changes, present a detailed engineering audit plan outlining:
+
+1. Issues you expect to address
+2. Files that will be modified
+3. Why each modification is necessary
+4. The order in which changes will be implemented
+
+Wait for approval before writing code.

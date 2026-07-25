@@ -1,0 +1,423 @@
+Excellent.
+
+This is the final phase of the project.
+
+No additional product functionality should be added after this point.
+
+The objective is to prepare the application for a flawless live demonstration and hackathon submission.
+
+Think like a founding product team preparing for Demo Day.
+
+==================================================
+PRIMARY OBJECTIVE
+==================================================
+
+Transform the application into a polished, presentation-ready product.
+
+Prioritize:
+
+• Demo reliability
+• User onboarding
+• Visual polish
+• Storytelling
+• Documentation
+• Submission quality
+
+The application should feel intentional, premium, and trustworthy.
+
+==================================================
+PART 1 — DEMO MODE
+==================================================
+
+Create a dedicated Demo Mode.
+
+This mode should allow a judge to experience the product without requiring a LinkedIn export.
+
+Provide:
+
+• One-click "Launch Demo"
+
+• Realistic fictional sample profile
+
+• Sample Opportunity Graph
+
+• Sample Chief of Staff Briefing
+
+• Sample Opportunity Brief
+
+• Sample Live Intelligence
+
+• Sample 30-Day Action Plan
+
+The sample should demonstrate the product's strongest capabilities.
+
+Clearly label it as demonstration data.
+
+Allow switching between Demo Mode and Personal Mode at any time.
+
+==================================================
+PART 2 — FIRST IMPRESSION
+==================================================
+
+Review the landing experience.
+
+The first screen should immediately communicate:
+
+What the product is
+
+Who it is for
+
+Why it is valuable
+
+The user should understand the value within five seconds.
+
+Review:
+
+Headline
+
+Subheadline
+
+Primary CTA
+
+Secondary CTA
+
+Empty states
+
+Loading states
+
+Success states
+
+Everything should reinforce the "AI Chief of Staff" positioning.
+
+==================================================
+PART 3 — STORYTELLING
+==================================================
+
+Review the entire product experience.
+
+Every screen should tell one continuous story:
+
+Import your career
+
+↓
+
+Understand your experience
+
+↓
+
+Identify your highest-leverage opportunity
+
+↓
+
+Gather live intelligence
+
+↓
+
+Produce an actionable plan
+
+Avoid disconnected screens.
+
+Everything should feel like one coherent workflow.
+
+==================================================
+PART 4 — DEMO EXPERIENCE
+==================================================
+
+Optimize the UI for live presentation.
+
+Ensure:
+
+Important information appears above the fold.
+
+Minimal scrolling is required.
+
+Loading transitions are smooth.
+
+Animations are subtle.
+
+Developer-only information is hidden outside Developer Mode.
+
+No unnecessary distractions.
+
+==================================================
+PART 5 — VISUAL POLISH
+==================================================
+
+Perform a final design review.
+
+Standardize:
+
+Spacing
+
+Typography
+
+Buttons
+
+Cards
+
+Icons
+
+Colors
+
+Badges
+
+Dividers
+
+Animations
+
+Hover states
+
+Focus states
+
+Success messages
+
+Error messages
+
+Maintain the existing design language.
+
+Do not redesign the interface.
+
+==================================================
+PART 6 — EMPTY STATES
+==================================================
+
+Every empty state should guide the user.
+
+Examples:
+
+No LinkedIn data imported
+
+No opportunities generated
+
+Research not yet performed
+
+No relationships identified
+
+Provide helpful guidance instead of blank screens.
+
+==================================================
+PART 7 — MICROCOPY
+==================================================
+
+Review every piece of interface text.
+
+Improve:
+
+Button labels
+
+Section titles
+
+Status messages
+
+Loading messages
+
+Error messages
+
+Tooltips
+
+Confirmation messages
+
+Keep language concise, professional, and consistent with the "Chief of Staff" identity.
+
+==================================================
+PART 8 — README
+==================================================
+
+Generate a professional README.md including:
+
+Project overview
+
+Problem statement
+
+Solution
+
+Key features
+
+Architecture overview
+
+Technology stack
+
+Folder structure
+
+Installation instructions
+
+Environment variables
+
+Running locally
+
+Future roadmap
+
+Known limitations
+
+License
+
+==================================================
+PART 9 — DOCUMENTATION
+==================================================
+
+Generate additional documentation:
+
+ARCHITECTURE.md
+
+Explain:
+
+Opportunity Graph
+
+Chief of Staff reasoning
+
+Research Planner
+
+Live Research Agent
+
+Research Normalization
+
+Opportunity Brief refinement
+
+Data flow
+
+System architecture
+
+==================================================
+PART 10 — HACKATHON SUBMISSION
+==================================================
+
+Generate polished submission materials.
+
+Include:
+
+Short product description (50 words)
+
+Medium product description (150 words)
+
+Long product description (300 words)
+
+Technical overview
+
+Innovation summary
+
+Why You.com was used
+
+Agentic workflow explanation
+
+Privacy approach
+
+Future roadmap
+
+Commercialization vision
+
+==================================================
+PART 11 — DEMO SCRIPT
+==================================================
+
+Generate:
+
+30-second elevator pitch
+
+3-minute demo script
+
+5-minute demo script
+
+Judge Q&A preparation
+
+Include likely questions such as:
+
+Why is this agentic?
+
+Why You.com?
+
+What differentiates this from LinkedIn AI or ChatGPT?
+
+How does the Opportunity Graph improve decision making?
+
+How would this scale commercially?
+
+How is user privacy protected?
+
+==================================================
+PART 12 — FINAL QUALITY REVIEW
+==================================================
+
+Review the application as if you are:
+
+A first-time user
+
+A recruiter
+
+A hiring manager
+
+A hackathon judge
+
+Identify anything confusing or distracting.
+
+Implement only low-risk improvements.
+
+==================================================
+PART 13 — RELEASE CHECKLIST
+==================================================
+
+Produce a final release checklist.
+
+Verify:
+
+Application builds successfully
+
+No TypeScript errors
+
+No lint errors
+
+No console errors
+
+No broken navigation
+
+No broken API routes
+
+Demo Mode functions correctly
+
+Research Live functions correctly
+
+Chief of Staff Briefing functions correctly
+
+Opportunity Brief functions correctly
+
+Action Plan functions correctly
+
+README is complete
+
+Documentation is complete
+
+Environment variables documented
+
+Ready for public demo
+
+==================================================
+IMPORTANT
+==================================================
+
+Do NOT add new major features.
+
+Do NOT redesign the architecture.
+
+Do NOT introduce risky refactoring.
+
+Do NOT increase technical complexity.
+
+Focus on polish, clarity, documentation, presentation quality, and launch readiness.
+
+Implement improvements incrementally.
+
+After every major milestone:
+
+• Verify the application builds successfully.
+
+• Verify existing functionality has not regressed.
+
+• Confirm that the application remains demo-ready.
+
+Before making any changes, present a launch implementation plan outlining:
+
+1. Planned improvements
+2. Files that will be modified
+3. Why each change is valuable
+4. Recommended implementation order
+
+Wait for approval before writing code.

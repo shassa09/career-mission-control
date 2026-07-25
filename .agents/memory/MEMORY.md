@@ -1,0 +1,4 @@
+- [Polish pass decisions](polish-pass.md) — design system conventions, animation classes, parser label sync requirement.
+- [Demo Mode architecture](demo-mode.md) — how Demo Mode is implemented; where data lives; prop passing pattern.
+- [API route conventions](api-route-conventions.md) — model, import path, error handling, and abort controller patterns for all API routes.
+- [Import redesign architecture](import-redesign.md) — multi-format import pipeline; DataTransfer async-safety rule; folder detection; IMPORT_STEPS sync requirement.

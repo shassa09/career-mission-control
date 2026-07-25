@@ -1,0 +1,162 @@
+Excellent.
+
+The application now generates an AI career strategy.
+
+We are now transforming it into a true agent.
+
+==================================================
+OBJECTIVE
+==================================================
+
+Integrate the You.com APIs.
+
+The AI should no longer rely only on uploaded career data.
+
+It should enrich its recommendations using LIVE web research.
+
+==================================================
+Architecture
+==================================================
+
+Create a reusable service:
+
+services/you/research.ts
+
+This service should be the ONLY place that communicates with You.com.
+
+Use environment variables.
+
+Never hardcode API keys.
+
+==================================================
+Workflow
+==================================================
+
+After the AI generates the initial strategy:
+
+Automatically identify the companies it recommends.
+
+Example:
+
+Stripe
+
+Anthropic
+
+Cursor
+
+OpenAI
+
+Databricks
+
+For each company:
+
+Call the You.com Research API.
+
+Retrieve:
+
+- Recent company news
+- Hiring activity
+- Product launches
+- Funding announcements
+- Leadership changes
+- AI initiatives
+- Public strategy
+- Relevant citations
+
+==================================================
+Second AI Pass
+==================================================
+
+Feed BOTH
+
+Career Analysis
+
++
+
+Live Company Research
+
+back into the Chief of Staff.
+
+Ask it to revise its recommendation.
+
+Prompt:
+
+"Given this person's background and the latest information about their target companies, what is now the highest-leverage action they should take?"
+
+==================================================
+UI
+==================================================
+
+Create a new section.
+
+Live Intelligence
+
+Each company should display:
+
+Company Name
+
+Latest Updates
+
+Why It Matters
+
+Source Citation
+
+Display loading states:
+
+Researching Stripe...
+
+Researching Anthropic...
+
+Researching Cursor...
+
+Then display
+
+Research Complete
+
+==================================================
+Highest-Leverage Action
+==================================================
+
+The recommendation should now explicitly reference live information.
+
+Example:
+
+"Stripe recently expanded its Global Payouts organization.
+
+Your payments experience is currently your largest gap.
+
+Building a payments-focused project before applying will significantly increase your competitiveness."
+
+This recommendation should clearly reference current events.
+
+==================================================
+Engineering
+==================================================
+
+Create:
+
+services/you/research.ts
+
+types/CompanyResearch.ts
+
+components/CompanyResearchCard.tsx
+
+Everything should be modular.
+
+Handle API failures gracefully.
+
+If research fails,
+
+continue using only Career Analysis.
+
+==================================================
+Developer Mode
+==================================================
+
+Display:
+
+Research JSON
+
+AI Final Recommendation
+
+Explain every file before asking for approval.

@@ -1,0 +1,188 @@
+Excellent.
+
+The application can now:
+
+- Import a user's career
+- Build a CareerMemory object
+- Generate Career Intelligence
+- Generate deterministic Missions
+
+Now we are replacing the deterministic Mission Planner with an AI Chief of Staff.
+
+==================================================
+OBJECTIVE
+==================================================
+
+The application should now think.
+
+This is the first AI feature.
+
+The AI is NOT a chatbot.
+
+The AI is an executive Chief of Staff.
+
+Its only objective is:
+
+"Maximize this person's probability of achieving their career goals."
+
+==================================================
+LLM
+==================================================
+
+Use OpenAI.
+
+Create one reusable service.
+
+services/openai/chiefOfStaff.ts
+
+This service should be the ONLY place that calls the LLM.
+
+==================================================
+SYSTEM PROMPT
+==================================================
+
+You are an elite executive Chief of Staff specializing in career strategy.
+
+You do not provide generic career advice.
+
+You deeply analyze a person's career history, professional network, skills, experience, and goals.
+
+Your responsibility is to determine the single highest-leverage action that maximizes the probability of achieving the user's stated career goal.
+
+Always reason step-by-step internally.
+
+Never expose chain of thought.
+
+Return structured JSON only.
+
+==================================================
+INPUT
+==================================================
+
+Provide the model:
+
+CareerMemory
+
+CareerInsights
+
+User Goal
+
+Example goal:
+
+"Become a Product Manager at Stripe."
+
+==================================================
+OUTPUT
+==================================================
+
+Return JSON matching this schema:
+
+{
+
+"executiveSummary": "...",
+
+"highestLeverageAction":{
+
+"title":"",
+
+"description":"",
+
+"reason":"",
+
+"expectedImpact":"",
+
+"confidence":0
+
+},
+
+"strengths":[
+
+...
+
+],
+
+"blindSpots":[
+
+...
+
+],
+
+"careerNarrative":"",
+
+"recommendedProjects":[
+
+...
+
+],
+
+"companiesToTarget":[
+
+...
+
+],
+
+"networkStrategy":[
+
+...
+
+]
+
+}
+
+==================================================
+IMPORTANT
+
+The AI should NOT generate generic advice.
+
+The recommendations must reference the uploaded career data.
+
+Every recommendation must explain WHY.
+
+==================================================
+UI
+
+Replace the deterministic Mission page.
+
+Create a premium report.
+
+Sections:
+
+Executive Summary
+
+Highest-Leverage Action ⭐
+
+Strengths
+
+Blind Spots
+
+Recommended Projects
+
+Companies to Target
+
+Network Strategy
+
+Career Narrative
+
+Everything should feel like a McKinsey strategy presentation.
+
+Minimal.
+
+Elegant.
+
+Premium.
+
+==================================================
+Developer Mode
+
+Display raw JSON below the report.
+
+==================================================
+Do NOT implement chat.
+
+Do NOT implement memory.
+
+Do NOT implement agents.
+
+Only implement a single AI analysis request.
+
+Explain every file before asking for approval.

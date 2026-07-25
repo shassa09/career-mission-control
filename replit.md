@@ -1,6 +1,6 @@
-# [Project name]
+# Career Mission Control
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+An AI-powered job-search assistant that acts as a personal Chief of Staff for getting hired.
 
 ## Run & Operate
 

@@ -1,0 +1,249 @@
+Excellent.
+
+The application now understands the user's career.
+
+We are now building the central object that the rest of the application will revolve around.
+
+Do NOT integrate OpenAI yet.
+
+Do NOT integrate You.com yet.
+
+Do NOT integrate One yet.
+
+==================================================
+
+OBJECTIVE
+
+==================================================
+
+Create a Mission Planner.
+
+The Mission Planner converts CareerInsights into actionable Missions.
+
+This version should use deterministic rules only.
+
+Future versions will use AI.
+
+==================================================
+
+Create a new type:
+
+Mission
+
+Fields:
+
+id
+
+title
+
+description
+
+priority
+
+confidence
+
+estimatedImpact
+
+reasoning
+
+nextSteps
+
+status
+
+==================================================
+
+Create a MissionPlanner service.
+
+Input:
+
+CareerMemory
+
+CareerInsights
+
+Output:
+
+Mission[]
+
+Generate between 3 and 5 missions.
+
+Examples:
+
+--------------------------------
+
+Mission
+
+Strengthen Your Stripe Network
+
+Reason:
+
+You already know multiple people connected to Stripe.
+
+Priority:
+
+High
+
+Confidence:
+
+82
+
+Impact:
+
+Very High
+
+--------------------------------
+
+Mission
+
+Highlight AI Experience
+
+Reason:
+
+Your strongest experience is AI Product Management.
+
+Priority:
+
+Medium
+
+Confidence:
+
+75
+
+Impact:
+
+High
+
+--------------------------------
+
+Mission
+
+Expand Payments Experience
+
+Reason:
+
+Few connections work in Payments.
+
+Priority:
+
+Medium
+
+Confidence:
+
+71
+
+Impact:
+
+High
+
+--------------------------------
+
+Mission
+
+Reconnect with Dormant Contacts
+
+Reason:
+
+You have many older LinkedIn relationships.
+
+Priority:
+
+Medium
+
+Confidence:
+
+68
+
+Impact:
+
+Medium
+
+==================================================
+
+Each Mission should include:
+
+Title
+
+Description
+
+Reasoning
+
+Confidence %
+
+Priority
+
+Expected Impact
+
+3-5 Next Steps
+
+==================================================
+
+UI
+
+Replace the Career Snapshot page with a new experience.
+
+Top of page:
+
+Career Intelligence Complete
+
+Below that:
+
+Current Mission
+
+Display ONE featured mission.
+
+Large card.
+
+Beautiful.
+
+Premium.
+
+Then below:
+
+Additional Missions
+
+Display remaining missions.
+
+Cards.
+
+Minimal.
+
+Inspired by Linear.
+
+==================================================
+
+Engineering
+
+Create:
+
+services/
+
+planner/
+
+missionPlanner.ts
+
+types/
+
+Mission.ts
+
+components/
+
+MissionCard.tsx
+
+MissionList.tsx
+
+==================================================
+
+Developer Mode
+
+Display the Mission JSON below the page.
+
+Everything remains deterministic.
+
+No AI.
+
+No external APIs.
+
+No databases.
+
+Keep the architecture modular because the Mission Planner will later be replaced by an AI planner.
+
+Explain every file before asking for approval.

@@ -1,0 +1,375 @@
+Excellent.
+
+The core functionality is now complete.
+
+From this point forward, we are NOT adding major features.
+
+We are transforming the application into something that feels like a premium AI product worthy of a keynote demo.
+
+The objective is for someone to immediately think:
+
+"This feels like Cursor, Linear, Notion AI, or Perplexity."
+
+==================================================
+OBJECTIVE
+==================================================
+
+Perform a complete UX and UI polish across the entire application.
+
+Do NOT redesign the product.
+
+Instead, refine every interaction.
+
+Every animation.
+
+Every transition.
+
+Every loading state.
+
+Every empty state.
+
+Every spacing decision.
+
+Every typography decision.
+
+==================================================
+DESIGN PRINCIPLES
+==================================================
+
+The interface should feel:
+
+Elegant
+
+Calm
+
+Fast
+
+Premium
+
+Confident
+
+Minimal
+
+Avoid visual clutter.
+
+Every element should have purpose.
+
+Whitespace is a feature.
+
+==================================================
+DESIGN LANGUAGE
+==================================================
+
+Use inspiration from:
+
+Cursor
+
+Linear
+
+Arc Browser
+
+Notion AI
+
+Vercel
+
+Apple Human Interface Guidelines
+
+Avoid looking like:
+
+Bootstrap
+
+Generic dashboards
+
+Material Admin Templates
+
+Hackathon projects
+
+==================================================
+TYPOGRAPHY
+==================================================
+
+Improve hierarchy.
+
+Large confident headings.
+
+Readable body text.
+
+Consistent spacing.
+
+Balanced line lengths.
+
+Premium font weights.
+
+No oversized cards.
+
+No crowded layouts.
+
+==================================================
+SPACING
+==================================================
+
+Review every page.
+
+Normalize spacing between:
+
+Sections
+
+Cards
+
+Buttons
+
+Headers
+
+Paragraphs
+
+Inputs
+
+Nothing should feel cramped.
+
+==================================================
+COLORS
+==================================================
+
+Keep the dark theme.
+
+Increase contrast slightly.
+
+Use subtle gradients only where appropriate.
+
+Primary accent should feel modern.
+
+Avoid neon.
+
+Avoid excessive glow.
+
+==================================================
+ICONS
+==================================================
+
+Standardize iconography.
+
+Use one consistent icon library.
+
+Icons should communicate meaning, not decoration.
+
+==================================================
+BUTTONS
+==================================================
+
+Primary actions should stand out.
+
+Secondary actions should be understated.
+
+Hover states should feel smooth.
+
+Pressed states should feel responsive.
+
+==================================================
+ANIMATIONS
+==================================================
+
+Use tasteful animations.
+
+Examples:
+
+Fade in reports
+
+Cards slide upward slightly
+
+Loading skeletons
+
+Progress transitions
+
+Expandable sections
+
+No flashy animations.
+
+Animations should communicate progress.
+
+==================================================
+LOADING EXPERIENCE
+==================================================
+
+Replace generic spinners.
+
+Create a staged experience.
+
+Example:
+
+Importing Career History...
+
+Analyzing Experience...
+
+Understanding Relationships...
+
+Preparing Chief of Staff Briefing...
+
+Ranking Opportunities...
+
+Finalizing Executive Report...
+
+Each stage should transition naturally.
+
+==================================================
+SKELETON STATES
+==================================================
+
+Every page should have premium skeleton loaders.
+
+Avoid blank screens.
+
+==================================================
+EMPTY STATES
+==================================================
+
+Create polished empty states.
+
+Example:
+
+No LinkedIn archive uploaded.
+
+Upload your archive to begin building your Opportunity Graph.
+
+==================================================
+ERROR STATES
+==================================================
+
+Gracefully handle:
+
+API failures
+
+Upload failures
+
+Parsing failures
+
+Timeouts
+
+Explain errors clearly.
+
+Offer recovery options.
+
+Never expose stack traces.
+
+==================================================
+MICROCOPY
+==================================================
+
+Rewrite all UI copy.
+
+Avoid generic wording like:
+
+Submit
+
+Run
+
+Analyze
+
+Instead use:
+
+Build Career Graph
+
+Prepare Briefing
+
+Research Live
+
+Pursue Opportunity
+
+Import Career
+
+Executive Summary
+
+Chief of Staff Briefing
+
+==================================================
+PROGRESS
+==================================================
+
+Users should always know:
+
+What is happening
+
+Why it is happening
+
+How much remains
+
+==================================================
+RESPONSIVENESS
+==================================================
+
+Optimize for:
+
+Desktop
+
+Tablet
+
+Mobile
+
+No broken layouts.
+
+==================================================
+ACCESSIBILITY
+==================================================
+
+Ensure:
+
+Keyboard navigation
+
+Visible focus states
+
+Accessible color contrast
+
+Appropriate ARIA labels
+
+==================================================
+PERFORMANCE
+==================================================
+
+Reduce unnecessary renders.
+
+Lazy load heavy components.
+
+Optimize transitions.
+
+Maintain responsiveness.
+
+==================================================
+FINAL PASS
+==================================================
+
+Review the entire application as if preparing for a live keynote.
+
+Identify:
+
+Visual inconsistencies
+
+Duplicate styles
+
+Unnecessary UI
+
+Confusing copy
+
+Inconsistent spacing
+
+Resolve every issue.
+
+==================================================
+DO NOT
+==================================================
+
+Do NOT add new features.
+
+Do NOT change the product architecture.
+
+Do NOT introduce new APIs.
+
+Do NOT change the user workflow.
+
+The goal is refinement, not expansion.
+
+==================================================
+SUCCESS CRITERIA
+==================================================
+
+The finished product should feel indistinguishable from a polished AI SaaS product built by a world-class design team.
+
+Before making changes, explain the proposed improvements by page and component, then request approval.

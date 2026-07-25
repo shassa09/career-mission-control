@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Career Mission Control"
+version = "1.0.0"
+id = "q53bdgdcK25dzMqw3aDXl6"
+
+[[services]]
+localPort = 3000
+name = "web"
+paths = ["/"]
+
+[services.env]
+PORT = "3000"
+
+[services.development]
+run = "pnpm --filter @workspace/career-mission-control run dev"
+
+[services.production]
+
+[services.production.build]
+args = ["pnpm", "--filter", "@workspace/career-mission-control", "run", "build"]
+
+[services.production.run]
+args = ["pnpm", "--filter", "@workspace/career-mission-control", "run", "start"]
+
+[services.production.run.env]
+PORT = "3000"
+NODE_ENV = "production"

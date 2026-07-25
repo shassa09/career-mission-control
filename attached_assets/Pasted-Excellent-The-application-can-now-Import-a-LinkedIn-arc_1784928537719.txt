@@ -1,0 +1,266 @@
+Excellent.
+
+The application can now:
+
+- Import a LinkedIn archive
+- Build CareerMemory
+- Generate Career Intelligence
+- Produce an AI Chief of Staff Briefing
+
+We are now building the most important capability in the application.
+
+==================================================
+OBJECTIVE
+==================================================
+
+The AI should understand relationships, not just experience.
+
+A person's greatest career opportunities often come through people they already know.
+
+We will create a Relationship Intelligence Engine.
+
+This version should work entirely from the uploaded LinkedIn archive.
+
+Do NOT integrate external APIs.
+
+==================================================
+NEW DOMAIN MODEL
+==================================================
+
+Create:
+
+RelationshipProfile
+
+Fields:
+
+id
+
+name
+
+headline
+
+company
+
+title
+
+location
+
+connectionDate
+
+lastInteractionDate
+
+sharedCompanies
+
+sharedSkills
+
+messageCount
+
+mutualConnections
+
+strengthScore
+
+opportunityScore
+
+relationshipType
+
+notes
+
+==================================================
+RELATIONSHIP TYPES
+==================================================
+
+Infer one of:
+
+Recruiter
+
+Hiring Manager
+
+Founder
+
+Product Leader
+
+Engineer
+
+Former Coworker
+
+Mentor
+
+Classmate
+
+Investor
+
+Peer
+
+Other
+
+==================================================
+OPPORTUNITY SCORE
+==================================================
+
+Create a scoring system (0–100).
+
+Factors may include:
+
+- Company relevance to the user's goals
+- Seniority
+- Existing relationship strength
+- Shared experience
+- Recent interaction
+- Shared skills
+- Career alignment
+
+Keep the scoring deterministic for now.
+
+==================================================
+RELATIONSHIP INSIGHTS
+==================================================
+
+Generate insights such as:
+
+You know 12 people at Stripe.
+
+You previously worked with 3 engineering leaders.
+
+Most of your strongest relationships are over 2 years old.
+
+You have several warm connections that have never been re-engaged.
+
+==================================================
+CHIEF OF STAFF UPGRADE
+==================================================
+
+The AI should now receive:
+
+CareerMemory
+
+CareerInsights
+
+RelationshipProfiles
+
+User Goal
+
+Instead of recommending generic actions, it should recommend PEOPLE.
+
+Example:
+
+Highest-Leverage Action
+
+Reach out to Sarah Kim.
+
+Reason:
+
+She recently joined Stripe Payments.
+
+You exchanged several messages.
+
+You share AI product experience.
+
+Your background closely aligns with her organization.
+
+Confidence:
+
+93%
+
+==================================================
+TOP OPPORTUNITIES
+==================================================
+
+Create a new section.
+
+Top Relationship Opportunities
+
+Display the top 10 people ranked by Opportunity Score.
+
+Each card should include:
+
+Photo placeholder
+
+Name
+
+Current Company
+
+Title
+
+Relationship Type
+
+Strength Score
+
+Opportunity Score
+
+Reason this person matters
+
+Suggested next action
+
+==================================================
+NETWORK MAP
+==================================================
+
+Create a simple visualization.
+
+Group relationships by company.
+
+Show counts.
+
+Example:
+
+Stripe (12)
+
+Google (8)
+
+OpenAI (2)
+
+Meta (5)
+
+IBM (14)
+
+This does NOT need to be interactive.
+
+==================================================
+ENGINEERING
+==================================================
+
+Create:
+
+services/relationships/
+
+relationshipEngine.ts
+
+relationshipScoring.ts
+
+types/
+
+RelationshipProfile.ts
+
+components/
+
+RelationshipCard.tsx
+
+RelationshipInsights.tsx
+
+NetworkMap.tsx
+
+==================================================
+DEVELOPER MODE
+
+Display:
+
+Relationship JSON
+
+Scoring Breakdown
+
+Top Opportunity Rankings
+
+==================================================
+IMPORTANT
+
+The application should still feel like an executive briefing.
+
+Do NOT build chat.
+
+Do NOT build autonomous agents.
+
+Do NOT build messaging.
+
+The objective is to identify WHO the user should invest time in and WHY.
+
+Explain every file before asking for approval.

@@ -1,0 +1,281 @@
+The current LinkedIn import flow only assumes a single import method.
+
+I want to redesign the import experience to be significantly more flexible while preserving the existing parser architecture.
+
+==================================================
+OBJECTIVE
+==================================================
+
+Users should be able to import their LinkedIn data in whichever format they have available.
+
+The application should intelligently detect the input format, parse the available data, and build the Opportunity Graph without requiring a complete archive.
+
+The import experience should feel forgiving, intelligent, and user-friendly.
+
+==================================================
+SUPPORTED IMPORT METHODS
+==================================================
+
+Support all three import methods:
+
+1. Complete LinkedIn ZIP archive (recommended)
+
+2. Extracted LinkedIn export folder
+
+3. Individual LinkedIn export files
+
+The parser should automatically determine which format has been provided.
+
+No manual selection should be required.
+
+==================================================
+SUPPORTED DATASETS
+==================================================
+
+For individual uploads, support the following MVP datasets:
+
+• Profile
+• Positions
+• Connections.csv
+• Skills.csv
+• Education
+• Certifications
+• Messages (metadata only)
+
+Messages should only extract:
+
+• participant
+• timestamp
+• message count
+
+Do NOT parse message contents.
+
+==================================================
+OPPORTUNITY GRAPH
+==================================================
+
+The Opportunity Graph should be constructed from whatever valid datasets are available.
+
+Missing files should never prevent the graph from being created.
+
+Instead:
+
+• Import available datasets
+• Skip unavailable datasets
+• Continue building the graph
+• Gracefully reduce functionality where necessary
+
+The parser should never fail simply because optional datasets are missing.
+
+==================================================
+IMPORT VALIDATION
+==================================================
+
+Validate uploaded files before parsing.
+
+Detect:
+
+• incorrect file names
+• unsupported file types
+• malformed CSV files
+• duplicate uploads
+• incomplete folders
+• corrupted ZIP archives
+
+Display clear recovery guidance.
+
+Never expose raw parser errors.
+
+==================================================
+IMPORT SUMMARY
+==================================================
+
+After import, display a concise summary.
+
+Example:
+
+Import Complete
+
+✓ Profile
+✓ Positions
+✓ Connections
+✓ Skills
+✓ Education
+✓ Certifications
+⚪ Messages not provided (optional)
+
+Opportunity Graph successfully generated.
+
+If optional datasets are missing, explain what additional insights they would enable.
+
+Example:
+
+Adding Messages allows Relationship Intelligence to identify stronger warm introductions and dormant contacts.
+
+==================================================
+USER INTERFACE
+==================================================
+
+Redesign the import screen.
+
+Display three clearly labeled options.
+
+----------------------------------
+
+Import Your Career
+
+Recommended
+
+📦 Upload LinkedIn ZIP Archive
+
+OR
+
+📁 Upload Extracted LinkedIn Folder
+
+OR
+
+📄 Upload Individual Files
+
+Supported:
+
+• Profile
+• Positions
+• Connections
+• Skills
+• Education
+• Certifications
+• Messages (optional)
+
+----------------------------------
+
+The ZIP archive should be recommended because it contains the most complete data.
+
+==================================================
+HELP USERS FIND THEIR DATA
+==================================================
+
+Add a small expandable help section.
+
+Title:
+
+Where do I get my LinkedIn data?
+
+Explain:
+
+Download your LinkedIn export from:
+
+Settings & Privacy
+→ Data Privacy
+→ Get a copy of your data
+
+Recommend downloading the complete archive.
+
+Also explain that users can upload only the supported files if they prefer.
+
+==================================================
+IMPORT EXPERIENCE
+==================================================
+
+Improve perceived quality.
+
+Show staged progress rather than a generic spinner.
+
+Examples:
+
+Detecting import format...
+
+Reading LinkedIn data...
+
+Building Opportunity Graph...
+
+Understanding your experience...
+
+Connecting your professional network...
+
+Preparing your Chief of Staff Briefing...
+
+Generating insights...
+
+Avoid generic "Loading..."
+
+==================================================
+ARCHITECTURE
+==================================================
+
+Keep parsing logic modular.
+
+Separate:
+
+Import detection
+
+ZIP extraction
+
+Folder traversal
+
+Individual file parsing
+
+Dataset validation
+
+Opportunity Graph generation
+
+Each parser should operate independently.
+
+This allows future LinkedIn datasets to be added without modifying existing parsers.
+
+==================================================
+ENGINEERING
+==================================================
+
+Create or refactor components as needed.
+
+Suggested structure:
+
+services/import/
+
+detectImportType.ts
+
+zipImporter.ts
+
+folderImporter.ts
+
+individualFileImporter.ts
+
+datasetValidator.ts
+
+graphBuilder.ts
+
+All parsers should output the same normalized Opportunity Graph model.
+
+The rest of the application should remain unaware of how the data was imported.
+
+==================================================
+BACKWARDS COMPATIBILITY
+==================================================
+
+Preserve the existing ZIP import workflow.
+
+Do not introduce regressions.
+
+Existing users should notice no behavioral changes except increased flexibility.
+
+==================================================
+IMPORTANT
+==================================================
+
+Do not redesign the Opportunity Graph.
+
+Do not change the Chief of Staff workflow.
+
+Do not modify downstream AI prompts.
+
+Only improve the import experience.
+
+Before implementing, provide:
+
+1. The proposed import architecture.
+2. The parser strategy for each import method.
+3. Files that will be created or modified.
+4. Any potential edge cases.
+5. A step-by-step implementation plan.
+
+Wait for approval before writing code.

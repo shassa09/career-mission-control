@@ -1,0 +1,219 @@
+Excellent.
+
+The application now understands:
+
+- Career history
+- Skills
+- Professional relationships
+- AI-generated strategy
+
+We are now replacing isolated recommendations with a unified Opportunity Engine.
+
+==================================================
+OBJECTIVE
+==================================================
+
+Every possible career opportunity should become a first-class object.
+
+Instead of showing separate recommendations, the application should identify, rank, and explain ALL opportunities available to the user.
+
+The user should feel like they are looking at an investment portfolio—but for their career.
+
+==================================================
+NEW DOMAIN MODEL
+==================================================
+
+Create:
+
+Opportunity
+
+Fields:
+
+id
+
+title
+
+type
+
+score
+
+confidence
+
+estimatedImpact
+
+estimatedEffort
+
+timeHorizon
+
+status
+
+reasoning
+
+recommendedActions
+
+supportingEvidence
+
+==================================================
+TYPES
+==================================================
+
+Support:
+
+Relationship
+
+Company
+
+Project
+
+Skill
+
+Job
+
+Networking
+
+Personal Brand
+
+Learning
+
+Interview
+
+Other
+
+==================================================
+OPPORTUNITY ENGINE
+==================================================
+
+Create:
+
+services/opportunities/
+
+opportunityEngine.ts
+
+The engine should merge information from:
+
+Career Insights
+
+Relationship Profiles
+
+Chief of Staff Analysis
+
+Generate between 15–30 opportunities.
+
+Each opportunity should receive a score (0–100).
+
+==================================================
+SCORING DIMENSIONS
+==================================================
+
+Each opportunity should include:
+
+Impact
+
+Likelihood of Success
+
+Effort Required
+
+Urgency
+
+Strategic Alignment
+
+Network Advantage
+
+Create a transparent scoring algorithm.
+
+==================================================
+RANKING
+==================================================
+
+Sort opportunities by score.
+
+Highlight the Top 3.
+
+These become:
+
+Today's Highest-Leverage Opportunities.
+
+==================================================
+EXPLANATIONS
+==================================================
+
+Every opportunity must explain:
+
+Why it matters
+
+Why now
+
+Why this is better than other opportunities
+
+What evidence supports the recommendation
+
+==================================================
+EXECUTIVE DASHBOARD
+==================================================
+
+Replace the previous report with a true executive dashboard.
+
+Top section:
+
+Today's Top Opportunities
+
+Below:
+
+Opportunity Portfolio
+
+Display all opportunities as premium cards.
+
+Each card should include:
+
+Score
+
+Expected Impact
+
+Effort
+
+Time Horizon
+
+Opportunity Type
+
+Reasoning
+
+Supporting Evidence
+
+==================================================
+FILTERS
+==================================================
+
+Allow filtering by:
+
+Opportunity Type
+
+Impact
+
+Effort
+
+Score
+
+==================================================
+DEVELOPER MODE
+==================================================
+
+Display:
+
+Opportunity JSON
+
+Scoring breakdown
+
+Ranking algorithm output
+
+==================================================
+IMPORTANT
+
+Do NOT add chat.
+
+Do NOT add agents.
+
+Do NOT add automation.
+
+The application should feel like a Bloomberg Terminal for career opportunities.
+
+Explain every file before asking for approval.
